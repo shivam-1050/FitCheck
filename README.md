@@ -74,6 +74,10 @@ The main purpose of this project is to practise HTML, CSS, Bootstrap and JavaScr
 
 **Shivam Yadav**
 
+## 🌐 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=netlify)](https://fitcheck-calculator.netlify.app)
+
 Frontend Developer
 
 ## 📌 Note
